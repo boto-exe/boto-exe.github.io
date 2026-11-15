@@ -44,7 +44,7 @@ int main() {
 
 Let's break down `MessageBoxA`:
 
-- The first parameter is a window handle (`HWND`). Passing `NULL` just means the message box has no parent window.
+- The first parameter is a window handle (`HWND`), we will discuss what a handle is in more detail in the next part of this series. Passing `NULL` just means the message box has no parent window.
 - The second parameter is the body text of the box.
 - The third is the title bar text.
 - The fourth is a set of flags controlling the buttons and icon shown. `MB_OK` gives us a single OK button, and `MB_ICONINFORMATION` gives us the little info icon.

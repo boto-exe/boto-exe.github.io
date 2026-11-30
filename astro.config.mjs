@@ -11,6 +11,10 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory' },
   markdown: {
+    syntaxHighlight: {
+      type: 'shiki',
+      excludeLangs: ['mermaid'],
+    },
     shikiConfig: { theme: 'github-dark-default', wrap: false },
     processor: unified({
       rehypePlugins: [

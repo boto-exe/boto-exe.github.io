@@ -11,10 +11,13 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-sans": "^5.1.0",
-    "@fontsource/jetbrains-mono": "^5.1.0",
-    "astro": "^7.4.4"
-  },
+  "@fontsource/ibm-plex-sans": "^5.1.0",
+  "@fontsource/jetbrains-mono": "^5.1.0",
+  "astro": "^7.4.4",
+  "mermaid": "^11.4.0",
+  "playwright": "^1.49.0",
+  "rehype-mermaid": "^3.0.0"
+},
   "devDependencies": {
     "gray-matter": "^4.0.3"
   },
